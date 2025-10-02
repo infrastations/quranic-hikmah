@@ -155,12 +155,14 @@ const Checkout = () => {
               </div>
 
               <div className="bg-muted/50 p-6 rounded-lg space-y-4">
-                <div className="flex items-center space-x-2">
-                  <RadioGroupItem value="cod" id="cod" defaultChecked />
-                  <Label htmlFor="cod" className="cursor-pointer font-semibold">
-                    {t.checkout.cashOnDelivery}
-                  </Label>
-                </div>
+                <RadioGroup defaultValue="cod">
+                  <div className="flex items-center space-x-2">
+                    <RadioGroupItem value="cod" id="cod" />
+                    <Label htmlFor="cod" className="cursor-pointer font-semibold">
+                      {t.checkout.cashOnDelivery}
+                    </Label>
+                  </div>
+                </RadioGroup>
                 <p className="text-sm text-muted-foreground">
                   {language === 'bn' 
                     ? 'ঘরে বসেই পণ্য হাতে পেয়ে মূল্য পরিশোধ করুন।' 
