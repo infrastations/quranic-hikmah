@@ -22,6 +22,7 @@ export const Header = () => {
     { path: '/books', label: t.nav.books },
     { path: '/vocabulary', label: t.nav.vocabulary },
     { path: '/articles', label: t.nav.articles },
+    { path: '/reviews', label: t.nav.reviews },
   ];
 
   const languages: { code: Language; label: string }[] = [

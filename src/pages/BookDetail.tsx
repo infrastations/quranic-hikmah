@@ -86,7 +86,11 @@ const BookDetail = () => {
               </div>
               
               <div className="space-y-4 pt-6">
-                <Button className="w-full" size="lg">
+                <Button 
+                  className="w-full" 
+                  size="lg"
+                  onClick={() => navigate('/checkout')}
+                >
                   <ShoppingCart className="mr-2 h-5 w-5" />
                   {language === 'bn' ? 'এখনই কিনুন' : language === 'ar' ? 'اشتري الآن' : 'Buy Now'}
                 </Button>
