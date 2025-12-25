@@ -23,6 +23,94 @@ export interface Book {
 
 export const booksData: Book[] = [
   {
+    id: 'quran-maryada',
+    title: {
+      en: "The Honor of Quran Holders",
+      bn: "কুরআন ধারকের মর্যাদা",
+      ar: "شرف حاملي القرآن"
+    },
+    description: {
+      en: "Discover the immense honor and status of those who memorize, recite, and live by the Quran. This book explores the virtues mentioned in Hadith.",
+      bn: "যারা কুরআন মুখস্থ করেন, তিলাওয়াত করেন এবং কুরআন অনুযায়ী জীবনযাপন করেন তাদের অপরিসীম সম্মান ও মর্যাদা আবিষ্কার করুন।",
+      ar: "اكتشف الشرف العظيم لحافظي القرآن"
+    },
+    price: "৳280",
+    originalPrice: "৳350",
+    image: "book-quran-maryada",
+    category: 'specific',
+    author: {
+      en: "Muhammad Amanullah",
+      bn: "মুহাম্মদ আমানুল্লাহ",
+      ar: "محمد أمان الله"
+    }
+  },
+  {
+    id: 'projnamoy-jibon',
+    title: {
+      en: "A Wisdom-filled Pure Life",
+      bn: "প্রজ্ঞাময় পরিশুদ্ধ জীবন",
+      ar: "حياة طاهرة مليئة بالحكمة"
+    },
+    description: {
+      en: "A comprehensive guide to living a pure, wisdom-filled life based on the teachings of Quran and Sunnah. Volume 1.",
+      bn: "সুন্নাহর আলোকে প্রজ্ঞাময় পরিশুদ্ধ জীবন যাপনের বিস্তৃত নির্দেশিকা। প্রথম খণ্ড।",
+      ar: "دليل شامل لحياة طاهرة مليئة بالحكمة"
+    },
+    price: "৳320",
+    originalPrice: "৳400",
+    image: "book-projnamoy-jibon",
+    category: 'specific',
+    author: {
+      en: "Hazrat Mawlana Safiur Rahman Rashidi",
+      bn: "হযরত মাওলানা সাফিউর রহমান রশিদী",
+      ar: "حضرت مولانا صفي الرحمن رشيدي"
+    }
+  },
+  {
+    id: 'arabic-grammar',
+    title: {
+      en: "Arabic Grammar Made Easy (Nahw & Sarf)",
+      bn: "সহজ আরবি ব্যাকরণ (নাহু ও সরফ)",
+      ar: "النحو والصرف بطريقة سهلة"
+    },
+    description: {
+      en: "A comprehensive guide to Arabic grammar covering Nahw and Sarf with practical examples from the Quran.",
+      bn: "কুরআন থেকে ব্যবহারিক উদাহরণসহ নাহু এবং সরফ সম্পর্কে একটি বিস্তৃত আরবি ব্যাকরণ গাইড।",
+      ar: "دليل شامل للنحو والصرف العربي"
+    },
+    price: "৳480",
+    originalPrice: "৳600",
+    image: "book-cover-6",
+    category: 'arabic',
+    author: {
+      en: "Dr. Faisal Rahman",
+      bn: "ড. ফয়সাল রহমান",
+      ar: "د. فيصل رحمن"
+    }
+  },
+  {
+    id: 'tajweed-basics',
+    title: {
+      en: "Tajweed Fundamentals for Quran Recitation",
+      bn: "কুরআন তিলাওয়াতের জন্য তাজবীদের মৌলিক বিষয়",
+      ar: "أساسيات التجويد لتلاوة القرآن"
+    },
+    description: {
+      en: "Master the art of Quranic recitation with proper pronunciation, articulation points, and tajweed rules explained simply.",
+      bn: "সঠিক উচ্চারণ, মাখরাজ এবং তাজবীদের নিয়মগুলি সহজভাবে ব্যাখ্যা করে কুরআন তিলাওয়াতের শিল্পে দক্ষতা অর্জন করুন।",
+      ar: "إتقان فن تلاوة القرآن بالنطق الصحيح"
+    },
+    price: "৳350",
+    originalPrice: "৳450",
+    image: "book-cover-5",
+    category: 'arabic',
+    author: {
+      en: "Hafiz Muhammad Yunus",
+      bn: "হাফেজ মুহাম্মদ ইউনুস",
+      ar: "حافظ محمد يونس"
+    }
+  },
+  {
     id: 'quran-vocab-1',
     title: {
       en: "Quranic Vocabulary - Lesson 1 & 2 (Paperback)",
@@ -152,50 +240,6 @@ export const booksData: Book[] = [
       en: "Asif Aziz",
       bn: "আসিফ আজিজ",
       ar: "آصف عزيز"
-    }
-  },
-  {
-    id: 'tajweed-basics',
-    title: {
-      en: "Tajweed Fundamentals for Quran Recitation",
-      bn: "কুরআন তিলাওয়াতের জন্য তাজবীদের মৌলিক বিষয়",
-      ar: "أساسيات التجويد لتلاوة القرآن"
-    },
-    description: {
-      en: "Master the art of Quranic recitation with proper pronunciation, articulation points, and tajweed rules explained simply.",
-      bn: "সঠিক উচ্চারণ, মাখরাজ এবং তাজবীদের নিয়মগুলি সহজভাবে ব্যাখ্যা করে কুরআন তিলাওয়াতের শিল্পে দক্ষতা অর্জন করুন।",
-      ar: "إتقان فن تلاوة القرآن بالنطق الصحيح"
-    },
-    price: "৳350",
-    originalPrice: "৳450",
-    image: "book-cover-5",
-    category: 'arabic',
-    author: {
-      en: "Hafiz Muhammad Yunus",
-      bn: "হাফেজ মুহাম্মদ ইউনুস",
-      ar: "حافظ محمد يونس"
-    }
-  },
-  {
-    id: 'arabic-grammar',
-    title: {
-      en: "Arabic Grammar Made Easy (Nahw & Sarf)",
-      bn: "সহজ আরবি ব্যাকরণ (নাহু ও সরফ)",
-      ar: "النحو والصرف بطريقة سهلة"
-    },
-    description: {
-      en: "A comprehensive guide to Arabic grammar covering Nahw and Sarf with practical examples from the Quran.",
-      bn: "কুরআন থেকে ব্যবহারিক উদাহরণসহ নাহু এবং সরফ সম্পর্কে একটি বিস্তৃত আরবি ব্যাকরণ গাইড।",
-      ar: "دليل شامل للنحو والصرف العربي"
-    },
-    price: "৳480",
-    originalPrice: "৳600",
-    image: "book-cover-6",
-    category: 'arabic',
-    author: {
-      en: "Dr. Faisal Rahman",
-      bn: "ড. ফয়সাল রহমান",
-      ar: "د. فيصل رحمن"
     }
   },
   {
