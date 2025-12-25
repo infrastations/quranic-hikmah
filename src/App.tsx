@@ -22,7 +22,7 @@ const App = () => (
       <LanguageProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
+        <BrowserRouter basename="/quranic-hikmah">
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/books" element={<Books />} />
