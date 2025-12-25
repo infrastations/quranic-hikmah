@@ -121,7 +121,7 @@ export const articlesData: Article[] = [
       bn: "অনেক মুসলমান আরবি পাঠ্য সম্পূর্ণভাবে না বুঝেই কুরআন পড়েন। এই নিবন্ধটি এমন শিক্ষার্থীদের অন্তর্দৃষ্টি শেয়ার করে যারা আরবি শেখার পরে কুরআনের গভীর সৌন্দর্য আবিষ্কার করেছেন...",
       ar: "يقرأ الكثير من المسلمين القرآن"
     },
-    image: "article-prayer",
+    image: "article-4",
     date: "2025-08-28",
     author: {
       en: "Mariam Aasila",
@@ -147,7 +147,7 @@ export const articlesData: Article[] = [
       bn: "পূর্ববর্তী ইসলামিক শিক্ষা পটভূমি ছাড়া শিক্ষার্থীরা প্রায়শই আরবি শেখায় ভীত বোধ করে। এই নির্দেশিকা সাধারণ শিক্ষার্থীদের কুরআনিক আরবি আয়ত্ত করার জন্য একটি কাঠামোগত পদ্ধতি সরবরাহ করে...",
       ar: "غالبًا ما يشعر الطلاب بدون خلفية"
     },
-    image: "article-time",
+    image: "article-5",
     date: "2025-08-20",
     author: {
       en: "Dr. Liaquat Hossen",
@@ -173,7 +173,7 @@ export const articlesData: Article[] = [
       bn: "ইসলাম আমাদের ক্ষমা এবং করুণা সম্পর্কে গভীর শিক্ষা দেয়, এমনকি যারা আমাদের ক্ষতি করেছে তাদের প্রতিও। কুরআন কখন এবং কীভাবে দয়া দেখাতে হবে সে সম্পর্কে দিকনির্দেশনা প্রদান করে...",
       ar: "يعلمنا الإسلام دروسًا عميقة"
     },
-    image: "article-mosque",
+    image: "article-6",
     date: "2025-08-15",
     author: {
       en: "Sheikh Ahmad Tashfiq",
@@ -181,5 +181,83 @@ export const articlesData: Article[] = [
       ar: "الشيخ أحمد تشفيق"
     },
     category: "Spiritual"
+  },
+  {
+    id: 'ramadan-preparation',
+    title: {
+      en: "Spiritual Preparation for Ramadan",
+      bn: "রমজানের জন্য আধ্যাত্মিক প্রস্তুতি",
+      ar: "الاستعداد الروحي لرمضان"
+    },
+    summary: {
+      en: "A comprehensive guide to preparing your heart and soul for the blessed month of Ramadan through Quranic practices.",
+      bn: "কুরআনিক অনুশীলনের মাধ্যমে পবিত্র রমজান মাসের জন্য আপনার হৃদয় এবং আত্মাকে প্রস্তুত করার একটি বিস্তৃত গাইড।",
+      ar: "دليل شامل لتحضير قلبك وروحك لشهر رمضان المبارك"
+    },
+    content: {
+      en: "Ramadan is the most blessed month in the Islamic calendar. This article provides practical steps to prepare spiritually, including increasing Quran recitation, night prayers, and self-reflection...",
+      bn: "রমজান ইসলামিক ক্যালেন্ডারে সবচেয়ে বরকতময় মাস। এই নিবন্ধটি আধ্যাত্মিকভাবে প্রস্তুতি নেওয়ার ব্যবহারিক পদক্ষেপ প্রদান করে...",
+      ar: "رمضان هو أكثر الشهور بركة في التقويم الإسلامي"
+    },
+    image: "article-4",
+    date: "2025-10-01",
+    author: {
+      en: "Ustaz Ibrahim Khan",
+      bn: "উস্তাজ ইব্রাহিম খান",
+      ar: "الأستاذ إبراهيم خان"
+    },
+    category: "Spiritual"
+  },
+  {
+    id: 'arabic-poetry',
+    title: {
+      en: "The Beauty of Arabic Poetry in the Quran",
+      bn: "কুরআনে আরবি কবিতার সৌন্দর্য",
+      ar: "جمال الشعر العربي في القرآن"
+    },
+    summary: {
+      en: "Exploring the literary excellence and poetic elements that make the Quran a masterpiece of Arabic literature.",
+      bn: "কুরআনকে আরবি সাহিত্যের মাস্টারপিস করে তুলেছে এমন সাহিত্যিক উৎকর্ষতা এবং কাব্যিক উপাদানগুলি অন্বেষণ করা।",
+      ar: "استكشاف التميز الأدبي والعناصر الشعرية"
+    },
+    content: {
+      en: "The Quran's linguistic beauty has captivated scholars for over 1400 years. This article delves into the rhetorical devices, metaphors, and structural beauty of Quranic Arabic...",
+      bn: "কুরআনের ভাষাগত সৌন্দর্য ১৪০০ বছরেরও বেশি সময় ধরে পণ্ডিতদের মুগ্ধ করেছে। এই নিবন্ধটি কুরআনিক আরবির অলঙ্কারশাস্ত্র, রূপক এবং কাঠামোগত সৌন্দর্য নিয়ে আলোচনা করে...",
+      ar: "لقد أسر الجمال اللغوي للقرآن العلماء لأكثر من ١٤٠٠ عام"
+    },
+    image: "article-5",
+    date: "2025-09-25",
+    author: {
+      en: "Prof. Aminah Siddiqui",
+      bn: "অধ্যাপক আমিনা সিদ্দিকী",
+      ar: "البروفيسور أمينة صديقي"
+    },
+    category: "Grammar"
+  },
+  {
+    id: 'family-quran',
+    title: {
+      en: "Building a Quran-Centered Family",
+      bn: "কুরআন-কেন্দ্রিক পরিবার গঠন",
+      ar: "بناء أسرة محورها القرآن"
+    },
+    summary: {
+      en: "Practical tips for incorporating Quranic teachings and Arabic learning into daily family life and raising righteous children.",
+      bn: "দৈনন্দিন পারিবারিক জীবনে কুরআনিক শিক্ষা এবং আরবি শেখার অন্তর্ভুক্ত করা এবং সৎ সন্তান লালন-পালনের ব্যবহারিক টিপস।",
+      ar: "نصائح عملية لدمج تعاليم القرآن وتعلم العربية في الحياة الأسرية"
+    },
+    content: {
+      en: "The family is the foundation of a strong Muslim community. This article shares practical strategies for making Quran a central part of family life, from daily recitations to learning Arabic together...",
+      bn: "পরিবার একটি শক্তিশালী মুসলিম সম্প্রদায়ের ভিত্তি। এই নিবন্ধটি কুরআনকে পারিবারিক জীবনের কেন্দ্রীয় অংশ করার জন্য ব্যবহারিক কৌশল শেয়ার করে...",
+      ar: "الأسرة هي أساس المجتمع المسلم القوي"
+    },
+    image: "article-6",
+    date: "2025-09-18",
+    author: {
+      en: "Sister Fatima Zahra",
+      bn: "বোন ফাতিমা জাহরা",
+      ar: "الأخت فاطمة الزهراء"
+    },
+    category: "Education"
   }
 ];

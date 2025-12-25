@@ -47,18 +47,18 @@ export const Footer = () => {
             <ul className="space-y-2">
               <li className="flex items-center gap-2 text-sm text-primary-foreground/80">
                 <Phone className="h-4 w-4" />
-                <span>+880 1742-68 38 12</span>
+                <span>+880 1853-728275</span>
               </li>
               <li className="flex items-center gap-2 text-sm text-primary-foreground/80">
                 <Mail className="h-4 w-4" />
-                <span>qarabic.net@gmail.com</span>
+                <span>quranic-hikmah@gmail.com</span>
               </li>
             </ul>
             <div className="flex gap-4 mt-4">
-              <a href="#" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <a href="https://www.facebook.com/saifulla.jafar.1" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 <Facebook className="h-5 w-5" />
               </a>
-              <a href="#" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+              <a href="https://www.youtube.com/@saifullahbinjafar1985" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 <Youtube className="h-5 w-5" />
               </a>
               <a href="#" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
