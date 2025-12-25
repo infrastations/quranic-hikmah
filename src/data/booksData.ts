@@ -153,5 +153,71 @@ export const booksData: Book[] = [
       bn: "আসিফ আজিজ",
       ar: "آصف عزيز"
     }
+  },
+  {
+    id: 'tajweed-basics',
+    title: {
+      en: "Tajweed Fundamentals for Quran Recitation",
+      bn: "কুরআন তিলাওয়াতের জন্য তাজবীদের মৌলিক বিষয়",
+      ar: "أساسيات التجويد لتلاوة القرآن"
+    },
+    description: {
+      en: "Master the art of Quranic recitation with proper pronunciation, articulation points, and tajweed rules explained simply.",
+      bn: "সঠিক উচ্চারণ, মাখরাজ এবং তাজবীদের নিয়মগুলি সহজভাবে ব্যাখ্যা করে কুরআন তিলাওয়াতের শিল্পে দক্ষতা অর্জন করুন।",
+      ar: "إتقان فن تلاوة القرآن بالنطق الصحيح"
+    },
+    price: "৳350",
+    originalPrice: "৳450",
+    image: "book-cover-5",
+    category: 'arabic',
+    author: {
+      en: "Hafiz Muhammad Yunus",
+      bn: "হাফেজ মুহাম্মদ ইউনুস",
+      ar: "حافظ محمد يونس"
+    }
+  },
+  {
+    id: 'arabic-grammar',
+    title: {
+      en: "Arabic Grammar Made Easy (Nahw & Sarf)",
+      bn: "সহজ আরবি ব্যাকরণ (নাহু ও সরফ)",
+      ar: "النحو والصرف بطريقة سهلة"
+    },
+    description: {
+      en: "A comprehensive guide to Arabic grammar covering Nahw and Sarf with practical examples from the Quran.",
+      bn: "কুরআন থেকে ব্যবহারিক উদাহরণসহ নাহু এবং সরফ সম্পর্কে একটি বিস্তৃত আরবি ব্যাকরণ গাইড।",
+      ar: "دليل شامل للنحو والصرف العربي"
+    },
+    price: "৳480",
+    originalPrice: "৳600",
+    image: "book-cover-6",
+    category: 'arabic',
+    author: {
+      en: "Dr. Faisal Rahman",
+      bn: "ড. ফয়সাল রহমান",
+      ar: "د. فيصل رحمن"
+    }
+  },
+  {
+    id: 'daily-duas',
+    title: {
+      en: "Daily Duas from Quran and Sunnah",
+      bn: "কুরআন ও সুন্নাহ থেকে দৈনন্দিন দোয়া",
+      ar: "الأدعية اليومية من القرآن والسنة"
+    },
+    description: {
+      en: "Collection of essential daily supplications with Arabic text, transliteration, translation, and explanations.",
+      bn: "আরবি পাঠ, প্রতিবর্ণীকরণ, অনুবাদ এবং ব্যাখ্যাসহ প্রয়োজনীয় দৈনন্দিন দোয়ার সংকলন।",
+      ar: "مجموعة الأدعية اليومية الأساسية"
+    },
+    price: "৳280",
+    originalPrice: "৳350",
+    image: "book-cover-7",
+    category: 'specific',
+    author: {
+      en: "Maulana Tariq Jameel",
+      bn: "মাওলানা তারিক জামিল",
+      ar: "مولانا طارق جميل"
+    }
   }
 ];

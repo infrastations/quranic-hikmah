@@ -8,11 +8,17 @@ import { Calendar, User, ArrowRight } from 'lucide-react';
 import articlePrayer from '@/assets/article-prayer.jpg';
 import articleTime from '@/assets/article-time.jpg';
 import articleMosque from '@/assets/article-mosque.jpg';
+import article4 from '@/assets/article-4.jpg';
+import article5 from '@/assets/article-5.jpg';
+import article6 from '@/assets/article-6.jpg';
 
 const articleImages: Record<string, string> = {
   'article-prayer': articlePrayer,
   'article-time': articleTime,
   'article-mosque': articleMosque,
+  'article-4': article4,
+  'article-5': article5,
+  'article-6': article6,
 };
 
 const Articles = () => {
