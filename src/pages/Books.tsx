@@ -13,6 +13,8 @@ import bookCover4 from '@/assets/book-cover-4.jpg';
 import bookCover5 from '@/assets/book-cover-5.jpg';
 import bookCover6 from '@/assets/book-cover-6.jpg';
 import bookCover7 from '@/assets/book-cover-7.jpg';
+import bookQuranMaryada from '@/assets/book-quran-maryada.png';
+import bookProjnamoyJibon from '@/assets/book-projnamoy-jibon.png';
 
 const bookImages: Record<string, string> = {
   'book-cover-1': bookCover1,
@@ -22,6 +24,8 @@ const bookImages: Record<string, string> = {
   'book-cover-5': bookCover5,
   'book-cover-6': bookCover6,
   'book-cover-7': bookCover7,
+  'book-quran-maryada': bookQuranMaryada,
+  'book-projnamoy-jibon': bookProjnamoyJibon,
 };
 
 const Books = () => {
